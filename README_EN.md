@@ -15,7 +15,9 @@
 
 Full-stack software engineer with 8 years of experience in cloud security and large-scale microservices, focused recently on enterprise AI platforms and agent engineering. Passionate about MCP servers, Agent Harness engineering, and the Claude Skills ecosystem.
 
-> 🌐 Homepage: [shaominfeng.github.io](https://shaominfeng.github.io/en/) &nbsp;&nbsp;·&nbsp;&nbsp; Writing: [blog](https://shaominfeng.github.io/blog/en/) &nbsp;&nbsp;·&nbsp;&nbsp; Series: [From Conversation to Collaboration](https://shaominfeng.github.io/blog/en/ai-evolution/)
+> 🌐 Homepage: [shaominfeng.github.io](https://shaominfeng.github.io/en/)<br>
+> ✍️ Writing: [blog](https://shaominfeng.github.io/blog/en/)<br>
+> 📚 Series: [From Conversation to Collaboration](https://shaominfeng.github.io/blog/en/ai-evolution/)
 
 - ☁️ 8 years building cloud security platforms and microservices (BFF gateway, multi-region HA, caching, event-driven architecture & production reliability)
 - 🤖 Deep diving into AI engineering with Claude Code, MCP servers, Agent Harness, and multi-agent workflows
