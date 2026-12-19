@@ -4,6 +4,8 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/shaominfeng?style=social)](https://github.com/shaominfeng)
 [![Email](https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shaominfeng8@gmail.com)
+[![Website](https://img.shields.io/badge/-Personal%20Site-E2451C?style=flat&logo=astro&logoColor=white)](https://shaominfeng.github.io/en/)
+[![Report](https://img.shields.io/badge/-AI%20Evolution%202022--2026-CD431D?style=flat&logo=readthedocs&logoColor=white)](https://shaominfeng.github.io/blog/en/ai-evolution/)
 
 [中文](./README.md) | **English**
 
@@ -11,15 +13,15 @@
 
 ## 👨‍💻 About Me
 
-Full-stack engineer with three years of enterprise AI platform work, focused on AI agents, cloud security and platform engineering. Passionate about exploring MCP servers and the Claude Skills ecosystem.
+Full-stack software engineer with 8 years of experience in cloud security and large-scale microservices, focused recently on enterprise AI platforms and agent engineering. Passionate about MCP servers, Agent Harness engineering, and the Claude Skills ecosystem.
 
-> 🌐 Homepage: [shaominfeng.github.io](https://shaominfeng.github.io/) · Writing: [blog](https://shaominfeng.github.io/blog/en/) · Series: [From Conversation to Collaboration](https://shaominfeng.github.io/blog/en/ai-evolution/)
+> 🌐 Homepage: [shaominfeng.github.io](https://shaominfeng.github.io/en/) · Writing: [blog](https://shaominfeng.github.io/blog/en/) · Series: [From Conversation to Collaboration](https://shaominfeng.github.io/blog/en/ai-evolution/)
 
-- 🔐 Experienced in cloud security solutions and microservices architecture
-- 🤖 Deep diving into AI-assisted development with Claude Code, MCP servers, and AI Agents
-- 🚀 Building automation workflows to boost developer productivity
+- ☁️ 8 years building cloud security platforms and microservices (BFF gateway, multi-region HA, caching, event-driven architecture & production reliability)
+- 🤖 Deep diving into AI engineering with Claude Code, MCP servers, Agent Harness, and multi-agent workflows
+- 🚀 Building automation workflows and tooling to boost developer productivity
 - 🏀 Basketball enthusiast and tech explorer
-- 🌏 Based in China, working in bilingual environment (Chinese/English)
+- 🌏 Based in China, working in a bilingual environment (Chinese/English)
 
 ## 🛠️ Tech Stack
 
@@ -46,7 +48,7 @@ Full-stack engineer with three years of enterprise AI platform work, focused on 
 
 ## 🔭 Current Focus
 
-- 🧠 **AI Agent Architecture**: Exploring Agentic SOC
+- 🧠 **AI Agent Engineering**: Agent Harness design, multi-agent workflows, and exploring Agentic SOC
 - 🔌 **MCP Server Development**: Building custom Model Context Protocol servers
 - ⚡ **Custom Claude Skills Ecosystem**: Building personalized skills ecosystem for development adaptation and productivity improvement
 - 🤖 **AI-Assisted Development**: Leveraging Claude Code, GitHub Copilot, and OpenCode for productivity gains

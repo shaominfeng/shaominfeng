@@ -13,13 +13,13 @@
 
 ## 👨‍💻 关于我
 
-全栈工程师，3 年企业 AI 平台实践，专注 AI Agent、云安全与平台工程。热衷于探索 MCP 服务器和 Claude Skills 生态系统。
+8 年全栈软件工程师，长期深耕云安全与大规模微服务架构，近年聚焦企业 AI 平台与 Agent 工程化实践。热衷于探索 MCP 服务器、Agent Harness 和自定义 Claude Skills 生态系统。
 
 > 🌐 个人主页：[shaominfeng.github.io](https://shaominfeng.github.io/) · 写作：[博客](https://shaominfeng.github.io/blog/) · 系列：[《从对话到协作》](https://shaominfeng.github.io/blog/ai-evolution/)
 
-- 🔐 在云安全解决方案和微服务架构方面经验丰富
-- 🤖 深入研究 AI 辅助开发，使用 Claude Code、MCP 服务器和 AI Agents
-- 🚀 构建自动化工作流以提升开发效率
+- ☁️ 8 年云安全与微服务实践：覆盖 BFF 网关、多区域高可用、缓存/消息架构及生产性能治理
+- 🤖 深耕 AI 工程化：使用 Claude Code、MCP 服务器、Agent Harness 与多 Agent 协作工作流
+- 🚀 构建自动化工作流与工具链，持续提升研发效率
 - 🏀 篮球爱好者和技术探索者
 - 🌏 位于中国，双语工作环境（中文/英文）
 
@@ -48,7 +48,7 @@
 
 ## 🔭 当前关注
 
-- 🧠 **AI Agent 架构**：探索 Agentic SOC
+- 🧠 **AI Agent 工程化**：Agent Harness 设计、多 Agent 协作工作流与 Agentic SOC 探索
 - 🔌 **MCP 服务器开发**：构建自定义模型上下文协议服务器
 - ⚡ **自定义 Claude Skills 生态系统**：构建个性化 Skills 生态系统适配开发，提升工作效率
 - 🤖 **AI 辅助开发**：利用 Claude Code、GitHub Copilot 和 OpenCode 提升生产力
